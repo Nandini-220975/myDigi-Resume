@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nandini | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Nandini</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list text-white fs-4"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#home"><i class="bi bi-house"></i>Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about"><i class="bi bi-person"></i>About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills"><i class="bi bi-code-slash"></i>Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects"><i class="bi bi-folder2"></i>Projects</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"><i class="bi bi-grid"></i>More</a>
+          <ul class="dropdown-menu" style="background:var(--bg2);border:1px solid var(--border);">
+            <li><a class="dropdown-item text-secondary" href="#gallery"><i class="bi bi-images me-2"></i>Gallery</a></li>
+            <li><a class="dropdown-item text-secondary" href="#interactive"><i class="bi bi-lightning me-2"></i>Interactive</a></li>
+          </ul>
+        </li>
+        <li class="nav-item ms-lg-2">
+          <a class="nav-link contact-btn" href="#contact"><i class="bi bi-envelope"></i>Contact Me</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container position-relative">
+    <div class="row align-items-center">
+      <div class="col-lg-6 order-2 order-lg-1">
+        <div class="badge-pill"><span class="dot"></span> Available for Opportunities</div>
+        <h1 class="hero-title">Hi, I'm<br><span class="name">Nandini</span></h1>
+        <p class="hero-subtitle">
+          <strong>Web Developer</strong> · Tech Enthusiast · CSE Student.<br>
+          Passionate about crafting elegant digital solutions and exploring the ever-evolving world of Computer Science.
+        </p>
+        <div class="hero-btns d-flex flex-wrap gap-3">
+          <a href="#projects" class="btn-primary-custom text-decoration-none"><i class="bi bi-folder2-open"></i> My Work</a>
+          <a href="#contact" class="btn-outline-custom text-decoration-none"><i class="bi bi-envelope"></i> Contact Me</a>
+        </div>
+        <div class="d-none d-md-block mt-4">
+          <div class="tooltip-demo">
+            <button class="tdbtn" data-bs-toggle="tooltip" title="HTML5 & CSS3"><i class="bi bi-filetype-html me-1" style="color:var(--accent)"></i>HTML5</button>
+            <button class="tdbtn" data-bs-toggle="tooltip" title="JavaScript ES6+"><i class="bi bi-filetype-js me-1" style="color:#f7df1e"></i>JavaScript</button>
+            <button class="tdbtn" data-bs-toggle="tooltip" title="Bootstrap 5"><i class="bi bi-bootstrap me-1" style="color:var(--purple)"></i>Bootstrap</button>
+            <button class="tdbtn" data-bs-toggle="tooltip" title="Python"><i class="bi bi-filetype-py me-1" style="color:var(--teal)"></i>Python</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 order-1 order-lg-2 d-flex justify-content-center">
+        <div class="hero-avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner">N</div>
+          </div>
+          <div class="float-tag t1"><i class="bi bi-code-slash"></i> Web Developer</div>
+          <div class="float-tag t2"><i class="bi bi-lightning-fill"></i> CSE Student</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <div class="section-tag">About Me</div>
+        <h2 class="section-title">Who I <span style="color:var(--accent)">Am</span></h2>
+        <p class="section-sub mb-4">I'm a B.Tech CSE student driven by curiosity and a passion for building things on the web. I love turning complex problems into clean, intuitive experiences.</p>
+        <div class="custom-alert d-flex align-items-center gap-2">
+          <i class="bi bi-info-circle-fill" style="color:var(--accent)"></i>
+          <span>Currently open to internships &amp; collaborative projects!</span>
+          <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="alert"></button>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-3 mb-4">
+          <div class="col-4"><div class="about-stat"><div class="num">10+</div><p>Labs Completed</p></div></div>
+          <div class="col-4"><div class="about-stat"><div class="num">6+</div><p>Technologies</p></div></div>
+          <div class="col-4"><div class="about-stat"><div class="num">2+</div><p>Projects Built</p></div></div>
+        </div>
+        <div class="glass-card">
+          <h5 class="mb-3"><i class="bi bi-stars me-2" style="color:var(--accent)"></i>What I Bring to the Table</h5>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent border-0 text-secondary d-flex align-items-center gap-2 py-2"><i class="bi bi-check-circle-fill" style="color:var(--teal)"></i> Strong foundation in web technologies (HTML, CSS, JS, Bootstrap)</li>
+            <li class="list-group-item bg-transparent border-0 text-secondary d-flex align-items-center gap-2 py-2"><i class="bi bi-check-circle-fill" style="color:var(--teal)"></i> Experience with backend development using PHP &amp; MongoDB</li>
+            <li class="list-group-item bg-transparent border-0 text-secondary d-flex align-items-center gap-2 py-2"><i class="bi bi-check-circle-fill" style="color:var(--teal)"></i> Familiar with Git &amp; version control workflows</li>
+            <li class="list-group-item bg-transparent border-0 text-secondary d-flex align-items-center gap-2 py-2"><i class="bi bi-check-circle-fill" style="color:var(--teal)"></i> Fast learner with a problem-solving mindset</li>
+            <li class="list-group-item bg-transparent border-0 text-secondary d-flex align-items-center gap-2 py-2"><i class="bi bi-check-circle-fill" style="color:var(--teal)"></i> Collaborative team player &amp; effective communicator</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag justify-content-center">My Skills</div>
+      <h2 class="section-title">Skills &amp; <span style="color:var(--accent)">Expertise</span></h2>
+      <p class="section-sub mx-auto">Technologies and tools I work with on a regular basis.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="glass-card h-100">
+          <h5 class="mb-4"><i class="bi bi-cpu me-2" style="color:var(--accent)"></i>Technical Proficiencies</h5>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>HTML5 / CSS3</span><span>Intermediate</span></div><div class="progress"><div class="progress-bar" style="width:70%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>JavaScript</span><span>Intermediate</span></div><div class="progress"><div class="progress-bar" style="width:65%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>Python</span><span>Intermediate</span></div><div class="progress"><div class="progress-bar teal" style="width:65%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>Java</span><span>Intermediate</span></div><div class="progress"><div class="progress-bar teal" style="width:60%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>PHP</span><span>Intermediate</span></div><div class="progress"><div class="progress-bar purple" style="width:60%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>SQL / Database</span><span>Intermediate</span></div><div class="progress"><div class="progress-bar purple" style="width:58%" role="progressbar"></div></div></div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="glass-card h-100">
+          <h5 class="mb-4"><i class="bi bi-people me-2" style="color:var(--teal)"></i>Professional Skills</h5>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>Creative Thinking</span><span class="badge" style="background:rgba(249,115,22,.15);color:var(--accent)">Strong</span></div><div class="progress"><div class="progress-bar" style="width:85%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>Time Management</span><span class="badge" style="background:rgba(20,184,166,.15);color:var(--teal)">Good</span></div><div class="progress"><div class="progress-bar teal" style="width:75%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>Team Collaboration</span><span class="badge" style="background:rgba(167,139,250,.15);color:var(--purple)">Core</span></div><div class="progress"><div class="progress-bar purple" style="width:80%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>Quick Learning</span><span class="badge" style="background:rgba(249,115,22,.15);color:var(--accent)">High</span></div><div class="progress"><div class="progress-bar" style="width:88%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>Debugging &amp; Problem Solving</span><span class="badge" style="background:rgba(20,184,166,.15);color:var(--teal)">Sharp</span></div><div class="progress"><div class="progress-bar teal" style="width:72%" role="progressbar"></div></div></div>
+          <div class="skill-bar-wrap"><div class="skill-label"><span>UI Sense &amp; Attention to Detail</span><span class="badge" style="background:rgba(167,139,250,.15);color:var(--purple)">Keen</span></div><div class="progress"><div class="progress-bar purple" style="width:78%" role="progressbar"></div></div></div>
+          <div class="mt-4">
+            <h6 class="mb-3" style="color:var(--muted);font-size:.85rem">Tools &amp; Technologies</h6>
+            <div>
+              <span class="skill-badge"><i class="bi bi-git"></i>Git</span>
+              <span class="skill-badge"><i class="bi bi-github"></i>GitHub</span>
+              <span class="skill-badge"><i class="bi bi-bootstrap"></i>Bootstrap</span>
+              <span class="skill-badge"><i class="bi bi-database"></i>MongoDB</span>
+              <span class="skill-badge"><i class="bi bi-server"></i>XAMPP</span>
+              <span class="skill-badge"><i class="bi bi-fire"></i>Firebase</span>
+              <span class="skill-badge"><i class="bi bi-code"></i>jQuery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag justify-content-center">Portfolio</div>
+      <h2 class="section-title">Featured <span style="color:var(--accent)">Projects</span></h2>
+      <p class="section-sub mx-auto">A collection of projects I've built during my academic journey.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-5">
+        <div class="project-card">
+          <div class="project-img orange">🛒</div>
+          <div class="project-body">
+            <span class="project-tag">E-Commerce</span>
+            <div class="project-title">ElectroMart</div>
+            <p class="project-desc">A full-featured electronics e-commerce platform with product listings, cart functionality, and user authentication.</p>
+            <div class="tech-stack"><span class="tech-chip">HTML</span><span class="tech-chip">CSS</span><span class="tech-chip">JavaScript</span><span class="tech-chip">PHP</span></div>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-sm btn-primary-custom" data-bs-toggle="modal" data-bs-target="#electroModal"><i class="bi bi-eye"></i> Details</button>
+              <button class="pop-btn btn btn-sm" data-bs-toggle="popover" title="Tech Stack" data-bs-content="HTML · CSS · JS · PHP · MySQL"><i class="bi bi-info-circle"></i> Stack</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-5">
+        <div class="project-card">
+          <div class="project-img purple">💼</div>
+          <div class="project-body">
+            <span class="project-tag" style="color:var(--purple);background:rgba(167,139,250,.1);border-color:rgba(167,139,250,.2)">Portfolio</span>
+            <div class="project-title">Digital Resume</div>
+            <p class="project-desc">This responsive portfolio website built with Bootstrap 5, featuring all Bootstrap components, jQuery integration and animations.</p>
+            <div class="tech-stack"><span class="tech-chip">Bootstrap 5</span><span class="tech-chip">jQuery</span><span class="tech-chip">HTML</span><span class="tech-chip">CSS</span></div>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-sm btn-primary-custom" data-bs-toggle="modal" data-bs-target="#resumeModal"><i class="bi bi-eye"></i> Details</button>
+              <button class="pop-btn btn btn-sm" data-bs-toggle="popover" title="Tech Stack" data-bs-content="Bootstrap 5 · jQuery · HTML · CSS · JS"><i class="bi bi-info-circle"></i> Stack</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag justify-content-center">Gallery</div>
+      <h2 class="section-title">My <span style="color:var(--accent)">Journey</span></h2>
+    </div>
+    <div id="journeyCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#journeyCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#journeyCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#journeyCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#journeyCarousel" data-bs-slide-to="3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active"><div class="carousel-slide s1"><div>🌐</div><h3>Web Development</h3><p>Building responsive &amp; interactive web experiences</p></div></div>
+        <div class="carousel-item"><div class="carousel-slide s2"><div>🗄️</div><h3>Backend &amp; Databases</h3><p>PHP, MongoDB &amp; XAMPP — server-side expertise</p></div></div>
+        <div class="carousel-item"><div class="carousel-slide s3"><div>🛒</div><h3>ElectroMart Project</h3><p>My flagship e-commerce project with full CRUD operations</p></div></div>
+        <div class="carousel-item"><div class="carousel-slide s4"><div>🔧</div><h3>Git &amp; Version Control</h3><p>Industry-level version control &amp; collaboration workflows</p></div></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#journeyCarousel" data-bs-slide="prev"><i class="bi bi-chevron-left text-white fs-5"></i></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#journeyCarousel" data-bs-slide="next"><i class="bi bi-chevron-right text-white fs-5"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- INTERACTIVE -->
+<section id="interactive">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag justify-content-center">Interactive</div>
+      <h2 class="section-title">Explore &amp; <span style="color:var(--accent)">Interact</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="glass-card h-100">
+          <h5 class="mb-3"><i class="bi bi-question-circle me-2" style="color:var(--accent)"></i>FAQs — Accordion</h5>
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"><i class="bi bi-mortarboard me-2" style="color:var(--accent)"></i>What am I currently studying?</button></h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">I'm pursuing a B.Tech in Computer Science &amp; Engineering, currently in my 2nd year, focused on Web Technologies, Data Structures, and Database Management.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2"><i class="bi bi-laptop me-2" style="color:var(--teal)"></i>What kind of projects do I build?</button></h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">I build web applications like ElectroMart — an e-commerce platform — and this portfolio itself. I enjoy both frontend design and backend integration.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3"><i class="bi bi-person-plus me-2" style="color:var(--purple)"></i>Am I open to collaboration?</button></h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Absolutely! I'm always open to learning, collaborating on interesting projects, and connecting with like-minded developers. Feel free to reach out!</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="glass-card h-100">
+          <h5 class="mb-3"><i class="bi bi-lightning me-2" style="color:var(--accent)"></i>jQuery Demo</h5>
+          <p style="color:var(--muted);font-size:.9rem" class="mb-3">Try these interactive elements powered by jQuery!</p>
+          <div id="toggleContent" class="custom-alert mb-3" style="display:none;">
+            <i class="bi bi-stars me-2" style="color:var(--accent)"></i>Hello! I appear using jQuery's <code>fadeToggle()</code>!
+          </div>
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <button class="btn btn-sm btn-primary-custom" id="toggleBtn"><i class="bi bi-eye"></i> Toggle</button>
+            <button class="btn btn-sm" id="colorBtn" style="background:rgba(20,184,166,.15);color:var(--teal);border:1px solid rgba(20,184,166,.3);border-radius:10px;padding:8px 16px;"><i class="bi bi-palette"></i> Color</button>
+            <button class="btn btn-sm" id="shakeBtn" style="background:rgba(167,139,250,.15);color:var(--purple);border:1px solid rgba(167,139,250,.3);border-radius:10px;padding:8px 16px;"><i class="bi bi-lightning-fill"></i> Animate</button>
+          </div>
+          <div id="animBox" class="p-3 text-center" style="background:rgba(249,115,22,.08);border:1px solid rgba(249,115,22,.2);border-radius:12px;transition:all .4s;">
+            <span id="animText" style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;">Hover or Click Me!</span>
+          </div>
+          <div class="mt-3">
+            <div id="hoverZone" class="p-3 text-center" style="border:1px dashed var(--border);border-radius:12px;cursor:pointer;transition:all .3s;color:var(--muted);font-size:.9rem;">
+              <i class="bi bi-cursor me-2"></i>Hover over me!
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag justify-content-center">Get In Touch</div>
+      <h2 class="section-title">Let's <span style="color:var(--accent)">Connect</span></h2>
+      <p class="section-sub mx-auto">Have an opportunity or just want to say hi? My inbox is always open!</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="contact-info-card"><div class="contact-icon ci-teal"><i class="bi bi-building"></i></div><div><h6>College</h6><small>RGUKT, Andhra Pradesh</small></div></div>
+        <div class="contact-info-card"><div class="contact-icon ci-purple"><i class="bi bi-github"></i></div><div><h6>GitHub</h6><small>github.com/Nandini</small></div></div>
+        <div class="contact-info-card"><div class="contact-icon ci-orange"><i class="bi bi-linkedin"></i></div><div><h6>LinkedIn</h6><small>linkedin.com/in/nandini</small></div></div>
+      </div>
+      <div class="col-lg-8">
+        <div class="glass-card contact-form">
+          <h5 class="mb-4"><i class="bi bi-send me-2" style="color:var(--accent)"></i>Send a Message</h5>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label>Your Name</label>
+              <div class="input-group"><span class="input-group-text"><i class="bi bi-person"></i></span><input type="text" class="form-control" placeholder="John Doe" id="contactName"><div class="invalid-feedback">Please enter your name.</div></div>
+            </div>
+            <div class="col-md-6">
+              <label>Email Address</label>
+              <div class="input-group"><span class="input-group-text"><i class="bi bi-envelope"></i></span><input type="email" class="form-control" placeholder="john@email.com" id="contactEmail"><div class="invalid-feedback">Enter a valid email.</div></div>
+            </div>
+            <div class="col-md-6">
+              <label>Password (demo)</label>
+              <div class="input-group"><span class="input-group-text"><i class="bi bi-lock"></i></span><input type="password" class="form-control" placeholder="••••••••"></div>
+            </div>
+            <div class="col-md-6">
+              <label>Type of Inquiry</label>
+              <select class="form-select"><option value="">Select inquiry type</option><option>Internship Opportunity</option><option>Collaboration</option><option>Project Feedback</option><option>General Query</option></select>
+            </div>
+            <div class="col-12">
+              <label>Message</label>
+              <textarea class="form-control" rows="4" placeholder="Type your message here..." id="contactMsg"></textarea>
+              <div class="invalid-feedback">Please enter a message.</div>
+            </div>
+            <div class="col-12">
+              <label class="mb-2">Preferred Contact Method</label><br>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="contactMethod" id="rmEmail" checked><label class="form-check-label" for="rmEmail"><i class="bi bi-envelope me-1"></i>Email</label></div>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="contactMethod" id="rmLinkedIn"><label class="form-check-label" for="rmLinkedIn"><i class="bi bi-linkedin me-1"></i>LinkedIn</label></div>
+              <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="contactMethod" id="rmGithub"><label class="form-check-label" for="rmGithub"><i class="bi bi-github me-1"></i>GitHub</label></div>
+            </div>
+            <div class="col-12">
+              <div class="form-check"><input class="form-check-input" type="checkbox" id="agreeCheck"><label class="form-check-label" for="agreeCheck">I agree to be contacted regarding my inquiry.</label></div>
+            </div>
+            <div class="col-12">
+              <button class="btn-primary-custom" id="submitBtn" type="button"><i class="bi bi-send-fill"></i> Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="mb-3">
+      <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+      <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+      <a href="#" class="social-link"><i class="bi bi-envelope"></i></a>
+      <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+    </div>
+    <p>© 2026 Nandini &nbsp;|&nbsp; Built with <i class="bi bi-heart-fill" style="color:var(--accent)"></i> &amp; Bootstrap 5</p>
+    <p>B.Tech CSE · Web Developer</p>
+  </div>
+</footer>
+
+<!-- MODALS -->
+<div class="modal fade" id="electroModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title"><i class="bi bi-cart3 me-2" style="color:var(--accent)"></i>ElectroMart — Details</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body">
+        <div class="project-img orange mb-3" style="border-radius:12px;">🛒</div>
+        <h6 style="color:var(--accent)">Overview</h6>
+        <p style="color:var(--muted)">A fully functional electronics e-commerce web application with product listings, shopping cart, and user authentication.</p>
+        <h6 style="color:var(--accent)" class="mt-3">Key Features</h6>
+        <ul style="color:var(--muted)"><li>User signup &amp; login with session management</li><li>Product catalog with search &amp; filter</li><li>Add to cart &amp; checkout flow</li><li>Responsive design across all devices</li><li>PHP backend with database connectivity</li></ul>
+        <div class="tech-stack mt-3"><span class="tech-chip">HTML5</span><span class="tech-chip">CSS3</span><span class="tech-chip">JavaScript</span><span class="tech-chip">PHP</span><span class="tech-chip">MySQL</span></div>
+      </div>
+      <div class="modal-footer"><button class="btn-outline-custom" data-bs-dismiss="modal">Close</button><button class="btn-primary-custom"><i class="bi bi-github"></i> View on GitHub</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="resumeModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title"><i class="bi bi-person-badge me-2" style="color:var(--purple)"></i>Digital Resume — Details</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body">
+        <div class="project-img purple mb-3" style="border-radius:12px;">💼</div>
+        <h6 style="color:var(--purple)">Overview</h6>
+        <p style="color:var(--muted)">This portfolio built as the Bootstrap Lab Task demonstrating all Bootstrap 5 components with jQuery integration.</p>
+        <h6 style="color:var(--purple)" class="mt-3">Bootstrap Features</h6>
+        <ul style="color:var(--muted)"><li>Responsive Grid (sm → xxl breakpoints)</li><li>Navbar with dropdown &amp; collapse</li><li>Cards, Carousel, Modal, Accordion, Tooltips, Popovers</li><li>Forms with validation (is-valid / is-invalid)</li><li>Progress bars, Badges, Alerts, List groups</li><li>jQuery for events, show/hide, modal trigger</li></ul>
+      </div>
+      <div class="modal-footer"><button class="btn-outline-custom" data-bs-dismiss="modal">Close</button><button class="btn-primary-custom"><i class="bi bi-github"></i> View on GitHub</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="successModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-2">
+      <div class="modal-body py-4">
+        <div style="font-size:3.5rem">🎉</div>
+        <h4 class="mt-3" style="font-family:'Syne',sans-serif;color:var(--accent)">Message Sent!</h4>
+        <p style="color:var(--muted)">Thanks for reaching out! I'll get back to you as soon as possible.</p>
+        <button class="btn-primary-custom mt-2" data-bs-dismiss="modal"><i class="bi bi-check-circle"></i> Awesome!</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
